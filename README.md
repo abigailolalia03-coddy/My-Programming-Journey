@@ -34,9 +34,10 @@ I'm a BSIT student who is starting my journey in the world of programming and te
 ## ⊹ ︶︶︶  ୨୧  ︶︶︶ ⊹ ︶︶︶  ୨୧  ︶︶︶ ⊹ ︶︶︶  ୨୧  ︶︶︶ ⊹
 ## My Codingsssss Yeszzzz :3 
 - [Midterm lab Task #1](https://nationalueduph-my.sharepoint.com/:u:/r/personal/portugalao_students_nu-clark_edu_ph/Documents/Microsoft%20Teams%20Chat%20Files/TwoDim.java?d=w306323b1ffd64e16850ae2544fa3bb3a&csf=1&web=1&e=lPqJon)
-- [Midterm lab Task #1](Link dito)
-- [Midterm lab Task #1](Link dito)
-- [Midterm lab Task #1](Link dito)
+- [Midterm lab Task #2](https://nationalueduph-my.sharepoint.com/:u:/r/personal/portugalao_students_nu-clark_edu_ph/Documents/Microsoft%20Teams%20Chat%20Files/ThreeDim.java?d=wcec62dd175c84f54955c9ccccfb2edff&csf=1&web=1&e=P2cTN5)
+- [Midterm lab Task #3](https://nationalueduph-my.sharepoint.com/:u:/r/personal/portugalao_students_nu-clark_edu_ph/Documents/Microsoft%20Teams%20Chat%20Files/StudentGradeMan.java?d=w5e5440ca9da941d7996abf9e9ae60097&csf=1&web=1&e=xrd3eM)
+- [Midterm lab Task #4](https://nationalueduph-my.sharepoint.com/:u:/r/personal/portugalao_students_nu-clark_edu_ph/Documents/Microsoft%20Teams%20Chat%20Files/StudentGradeMan%201.java?d=wc97f64d2edc345dfbf5d5fcbf1f98948&csf=1&web=1&e=MKdmgJ)
+
 ## My Journey ( ꩜ ᯅ ꩜;)⁭ ⁭
 
 This repository contains my programming activities, exercises, practice codes, and projects as I continue learning.
