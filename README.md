@@ -49,7 +49,3 @@ This repository contains my programming activities, exercises, practice codes, a
  "Every expert was once a beginner hehe."
 
 Thanks for visiting my profile! ♡ ₍₍⚞(˶>ᗜ<˶)⚟⁾⁾\
-
-# Require maintainer's :+1: for changes to the .github/ repo-config files
-# mainly due to https://github.com/probot/settings privilege escalation
-.github/* @pages-themes/maintainers
