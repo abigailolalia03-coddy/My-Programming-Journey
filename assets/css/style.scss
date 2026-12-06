@@ -1,189 +1,181 @@
 ---
 ---
 
-// ♡ strwbrycodes · pink cute gothic ♡
+// ♡ strwbrycodes · pink gothic · moving ribbon + 3D desk girl ♡
 // Put this file at: assets/css/style.scss
+// Put the picture at: assets/images/desk-girl.png
 
 // ---------- palette ----------
-$plum-black:   #1a0f18;   // page background
-$plum:         #2a1626;   // cards / code
-$wine:         #4a1d3d;   // deep header shade
-$berry:        #8a2455;   // header glow
-$hot-pink:     #ff7eb6;   // links + accents
-$blush:        #f9d3e3;   // body text
-$ribbon:       #ffb3d1;   // headings
-$lace:         #fff0f6;   // brightest highlights
+$blush:      #ffd6e7;   // page background
+$petal:      #fff0f6;   // cards
+$pink:       #ff8fbd;   // soft accents
+$hot-pink:   #e0457f;   // strong accents
+$link:       #b0215f;   // links (readable on pink)
+$black:      #140a12;   // gothic black
+$plum:       #3a1531;   // header / code
+$text:       #2a1226;   // body text
 
-// ---------- override Cayman variables (must come BEFORE the import) ----------
-$header-heading-color:       $lace;
-$header-bg-color:            $wine;
-$header-bg-color-secondary:  $berry;
-$section-headings-color:     $ribbon;
-$body-text-color:            $blush;
-$body-link-color:            $hot-pink;
-$blockquote-text-color:      $ribbon;
+// ---------- Cayman variable overrides (before the import) ----------
+$header-heading-color:       $petal;
+$header-bg-color:            $black;
+$header-bg-color-secondary:  $plum;
+$section-headings-color:     $black;
+$body-text-color:            $text;
+$body-link-color:            $link;
+$blockquote-text-color:      $plum;
 $blockquote-border-color:    $hot-pink;
 $code-bg-color:              $plum;
-$code-text-color:            $lace;
-$border-color:               #5c2a4d;
-$table-border-color:         #5c2a4d;
-$hr-border-color:            #5c2a4d;
+$code-text-color:            $petal;
+$border-color:               $black;
+$table-border-color:         $black;
+$hr-border-color:            $pink;
 
 @import "jekyll-theme-cayman";
 
-// ---------- fonts ----------
-@import url("https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@500;700&family=Quicksand:wght@400;500;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@500;700;800&family=Quicksand:wght@400;500;700&display=swap");
 
-$font-display: "Grenze Gotisch", "Georgia", serif;
+$font-display: "Grenze Gotisch", Georgia, serif;
 $font-body:    "Quicksand", "Helvetica Neue", Arial, sans-serif;
 
 // ---------- base ----------
 html { scroll-behavior: smooth; }
 
 body {
+  position: relative;
   font-family: $font-body;
-  background-color: $plum-black;
-  // tiny pink polka dots, like sprinkles on a dark cake
+  color: $text;
+  background-color: $blush;
   background-image:
-    radial-gradient(rgba($hot-pink, .10) 1.5px, transparent 1.5px),
-    radial-gradient(rgba($hot-pink, .06) 1px, transparent 1px);
-  background-size: 28px 28px, 28px 28px;
-  background-position: 0 0, 14px 14px;
-  color: $blush;
+    radial-gradient(rgba($hot-pink, .18) 1.5px, transparent 1.5px),
+    radial-gradient(rgba($black, .07) 1px, transparent 1px);
+  background-size: 26px 26px, 26px 26px;
+  background-position: 0 0, 13px 13px;
+  overflow-x: hidden;
 }
 
-::selection { background: $hot-pink; color: $plum-black; }
+::selection { background: $black; color: $pink; }
 
-// ---------- header with scalloped lace edge (the star of the show) ----------
+// ---------- header: black lace with pink glow ----------
 .page-header {
   position: relative;
   padding-bottom: 5.5rem;
-  background-color: $wine;
+  background-color: $black;
   background-image:
-    radial-gradient(circle at 20% 20%, rgba($hot-pink, .35), transparent 45%),
-    radial-gradient(circle at 85% 70%, rgba($ribbon, .20), transparent 40%),
-    linear-gradient(160deg, $plum-black 0%, $wine 55%, $berry 100%);
+    radial-gradient(circle at 18% 25%, rgba($hot-pink, .55), transparent 45%),
+    radial-gradient(circle at 85% 75%, rgba($pink, .35), transparent 42%),
+    linear-gradient(160deg, $black 0%, $plum 100%);
 
-  // scalloped lace trim along the bottom
+  // scalloped lace edge in the page's pink
   &::after {
     content: "";
     position: absolute;
     left: 0; right: 0; bottom: -1px;
     height: 22px;
-    background:
-      radial-gradient(circle at 14px 0, transparent 13px, $plum-black 14px) repeat-x;
+    background: radial-gradient(circle at 14px 0, transparent 13px, $blush 14px) repeat-x;
     background-size: 28px 22px;
     pointer-events: none;
   }
-  // thin dotted stitching just above the trim
   &::before {
     content: "";
     position: absolute;
     left: 0; right: 0; bottom: 26px;
-    border-top: 2px dotted rgba($ribbon, .55);
+    border-top: 2px dotted rgba($pink, .7);
     pointer-events: none;
   }
 }
 
 .project-name {
   font-family: $font-display;
-  font-weight: 700;
+  font-weight: 800;
   font-size: 3.2rem;
-  letter-spacing: .02em;
-  color: $lace;
-  text-shadow:
-    0 0 6px rgba($hot-pink, .9),
-    0 0 22px rgba($hot-pink, .55),
-    2px 2px 0 $wine;
+  color: $petal;
+  text-shadow: 0 0 6px $hot-pink, 0 0 22px rgba($hot-pink, .7), 2px 2px 0 $black;
 }
 
 .project-tagline {
-  font-family: $font-body;
   font-weight: 500;
-  color: $ribbon;
+  color: $pink;
   opacity: 1;
   max-width: 34rem;
   margin-left: auto;
   margin-right: auto;
 }
 
-// ---------- buttons ----------
 .btn {
-  font-family: $font-body;
   font-weight: 700;
-  color: $lace;
-  background-color: rgba($plum-black, .35);
-  border: 2px solid $ribbon;
+  color: $petal;
+  background-color: rgba($black, .4);
+  border: 2px solid $pink;
   border-radius: 999px;
   padding: .55rem 1.3rem;
   transition: background-color .2s, color .2s, box-shadow .2s;
-
   &:hover {
-    color: $plum-black;
-    background-color: $ribbon;
-    border-color: $ribbon;
-    box-shadow: 0 0 14px rgba($hot-pink, .8);
+    color: $black;
+    background-color: $pink;
+    box-shadow: 0 0 16px rgba($hot-pink, .9);
   }
 }
 
-// ---------- content ----------
+// ---------- content card ----------
 .main-content {
+  position: relative;
+  z-index: 2;
+  margin-top: 1.5rem;
+  margin-bottom: 2.5rem;
+  background: rgba($petal, .92);
+  border: 2px solid $black;
+  border-radius: 18px;
+  box-shadow: 7px 7px 0 $black, 7px 7px 0 2px $pink;
   font-family: $font-body;
   line-height: 1.75;
-  color: $blush;
+  color: $text;
 
   h1, h2, h3, h4, h5, h6 {
     font-family: $font-display;
-    font-weight: 700;
-    color: $ribbon;
+    font-weight: 800;
+    color: $black;
     margin-top: 2rem;
   }
-
-  h1 { font-size: 2.3rem; text-shadow: 0 0 12px rgba($hot-pink, .45); }
+  h1 { font-size: 2.3rem; text-shadow: 2px 2px 0 rgba($pink, .8); }
   h2 {
     font-size: 1.9rem;
-    border-bottom: 2px dotted rgba($ribbon, .45);
+    border-bottom: 2px dotted $hot-pink;
     padding-bottom: .3rem;
-    // a little bow-ish heart before each section title
-    &::before { content: "♡ "; color: $hot-pink; }
+    &::before { content: "♱ "; color: $hot-pink; }
   }
-  h3 { font-size: 1.5rem; }
+  h3 { font-size: 1.5rem; &::before { content: "♡ "; color: $hot-pink; } }
 
   a {
-    color: $hot-pink;
+    color: $link;
+    font-weight: 700;
     text-decoration: none;
-    border-bottom: 1px dashed rgba($hot-pink, .6);
-    transition: color .15s, text-shadow .15s;
-
-    &:hover {
-      color: $lace;
-      text-shadow: 0 0 10px $hot-pink;
-    }
+    border-bottom: 2px dashed rgba($hot-pink, .7);
+    transition: color .15s, background-color .15s;
+    &:hover { color: $petal; background: $black; border-bottom-color: $black; }
   }
 
-  // list bullets become tiny hearts
   ul { list-style: none; padding-left: 1.4rem; }
   ul > li { position: relative; }
   ul > li::before {
     content: "♥";
     position: absolute;
     left: -1.3rem;
-    color: $hot-pink;
-    font-size: .8em;
     top: .25em;
+    font-size: .8em;
+    color: $hot-pink;
   }
 
   img {
     max-width: 100%;
-    border: 2px solid $ribbon;
+    border: 2px solid $black;
     border-radius: 14px;
-    box-shadow: 0 0 18px rgba($hot-pink, .3);
+    box-shadow: 4px 4px 0 $pink;
   }
 
   blockquote {
     margin: 1.5rem 0;
     padding: .6rem 1.2rem;
-    background: rgba($plum, .8);
+    background: rgba($pink, .22);
     border-left: 4px solid $hot-pink;
     border-radius: 0 12px 12px 0;
     font-style: italic;
@@ -195,65 +187,162 @@ body {
     background: none;
     text-align: center;
     overflow: visible;
-    &::after {
-      content: "✦ ♡ ✦";
-      color: $hot-pink;
-      letter-spacing: .6em;
-      font-size: .9rem;
-    }
+    &::after { content: "✦ ♱ ✦"; color: $hot-pink; letter-spacing: .6em; font-size: .9rem; }
   }
 
   table {
     border-collapse: separate;
     border-spacing: 0;
-    border: 1px solid #5c2a4d;
+    border: 2px solid $black;
     border-radius: 12px;
     overflow: hidden;
-    th { background: $wine; color: $lace; }
-    td { background: rgba($plum, .7); }
-    th, td { border-color: #5c2a4d; }
+    th { background: $black; color: $pink; }
+    td { background: rgba($petal, .8); }
+    th, td { border-color: $black; }
   }
 
   code {
-    font-family: "Fira Code", "Consolas", monospace;
+    font-family: "Fira Code", Consolas, monospace;
     background: $plum;
-    color: $ribbon;
-    border: 1px solid #5c2a4d;
+    color: $pink;
     border-radius: 6px;
     padding: .1em .4em;
   }
-
   pre, .highlight pre {
     background: $plum;
-    border: 1px solid $ribbon;
+    border: 2px solid $black;
     border-radius: 12px;
-    box-shadow: 0 0 0 3px $plum-black, 0 0 0 4px rgba($hot-pink, .5);
-    code { background: none; border: 0; padding: 0; color: $lace; }
+    box-shadow: 4px 4px 0 $pink;
+    code { background: none; padding: 0; color: $petal; }
   }
 }
 
-// ---------- footer ----------
 .site-footer {
-  font-family: $font-body;
-  border-top: 2px dotted rgba($ribbon, .45);
-  color: rgba($blush, .7);
-  a { color: $hot-pink; }
+  position: relative;
+  z-index: 2;
+  border-top: 2px dotted $hot-pink;
+  color: $plum;
+  a { color: $link; }
 }
 
-// ---------- keyboard focus (accessibility) ----------
-a:focus-visible, .btn:focus-visible {
-  outline: 3px solid $lace;
-  outline-offset: 3px;
+// =====================================================
+//  ★ MOVING BLACK RIBBON (left side, fixed, swaying in 3D)
+// =====================================================
+body::before {
+  content: "";
+  position: fixed;
+  top: -4vh;
+  left: 1.2vw;
+  width: 84px;
+  height: 108vh;
+  z-index: 1;
+  pointer-events: none;
+
+  // satin sheen + pink stitching down the middle
+  background:
+    repeating-linear-gradient(180deg, $pink 0 7px, transparent 7px 15px) center / 3px 100% no-repeat,
+    linear-gradient(90deg, #050205 0%, #2e2430 22%, #0b060a 40%, #4a3a4d 54%, #0b060a 70%, #2e2430 88%, #050205 100%);
+  background-size: 3px 100%, 100% 100%;
+  filter: drop-shadow(6px 8px 0 rgba($hot-pink, .35)) drop-shadow(0 0 10px rgba($black, .4));
+
+  transform-origin: top center;
+  transform: perspective(700px) rotateY(-20deg);
+  clip-path: polygon(
+    10% 0%, 40% 0%, 90% 0%,
+    86% 12%, 90% 25%, 84% 38%, 88% 50%, 82% 62%, 88% 75%, 84% 88%, 90% 100%,
+    10% 100%,
+    14% 88%, 8% 75%, 14% 62%, 10% 50%, 16% 38%, 10% 25%, 14% 12%
+  );
+  animation:
+    ribbon-wave 5.5s ease-in-out infinite,
+    ribbon-swing 7s ease-in-out infinite;
 }
 
-// ---------- mobile ----------
+@keyframes ribbon-wave {
+  0%, 100% {
+    clip-path: polygon(
+      10% 0%, 40% 0%, 90% 0%,
+      86% 12%, 90% 25%, 84% 38%, 88% 50%, 82% 62%, 88% 75%, 84% 88%, 90% 100%,
+      10% 100%,
+      14% 88%, 8% 75%, 14% 62%, 10% 50%, 16% 38%, 10% 25%, 14% 12%
+    );
+  }
+  50% {
+    clip-path: polygon(
+      10% 0%, 40% 0%, 90% 0%,
+      98% 12%, 84% 25%, 98% 38%, 82% 50%, 98% 62%, 84% 75%, 98% 88%, 90% 100%,
+      10% 100%,
+      2% 88%, 16% 75%, 2% 62%, 18% 50%, 2% 38%, 16% 25%, 2% 12%
+    );
+  }
+}
+
+@keyframes ribbon-swing {
+  0%, 100% { transform: perspective(700px) rotateY(-24deg) rotateZ(-1.5deg); background-position: center, 0 0; }
+  50%      { transform: perspective(700px) rotateY(24deg)  rotateZ(1.5deg);  background-position: center, 60px 0; }
+}
+
+// =====================================================
+//  ★ 3D DESK GIRL (right side, fixed, floating + turning)
+// =====================================================
+body::after {
+  content: "";
+  position: fixed;
+  right: 1.5vw;
+  bottom: 18px;
+  width: 210px;
+  height: 210px;
+  z-index: 1;
+  pointer-events: none;
+
+  background: url("{{ '/assets/images/desk-girl.png' | relative_url }}") center bottom / contain no-repeat;
+
+  // stacked hard shadows = chunky extruded "3D" depth, then a pink glow
+  filter:
+    drop-shadow(1px 1px 0 $black)
+    drop-shadow(2px 2px 0 $black)
+    drop-shadow(3px 3px 0 $black)
+    drop-shadow(4px 4px 0 $black)
+    drop-shadow(0 0 16px rgba($hot-pink, .6));
+
+  transform-origin: center bottom;
+  transform: perspective(800px) rotateY(-16deg);
+  animation: girl-float 4.5s ease-in-out infinite, girl-turn 8s ease-in-out infinite;
+}
+
+@keyframes girl-float {
+  0%, 100% { margin-bottom: 0; }
+  50%      { margin-bottom: 14px; }
+}
+@keyframes girl-turn {
+  0%, 100% { transform: perspective(800px) rotateY(-18deg) rotateX(3deg); }
+  50%      { transform: perspective(800px) rotateY(18deg)  rotateX(-2deg); }
+}
+
+// ---------- not enough side room? tuck things away ----------
+@media screen and (max-width: 1350px) {
+  body::before { width: 56px; left: 0; opacity: .9; }
+  body::after {
+    // sits at the end of the page instead of floating over text
+    position: static;
+    display: block;
+    width: 200px;
+    height: 200px;
+    margin: 0 auto 1.5rem;
+    animation: girl-turn 8s ease-in-out infinite;
+  }
+}
 @media screen and (max-width: 42em) {
   .project-name { font-size: 2.2rem; }
   .page-header { padding-bottom: 4.5rem; }
+  body::before { width: 34px; opacity: .8; }
 }
 
-// ---------- respect reduced motion ----------
+// ---------- accessibility ----------
+a:focus-visible, .btn:focus-visible { outline: 3px solid $hot-pink; outline-offset: 3px; }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  body::before, body::after { animation: none; }
   * { transition: none !important; }
 }
