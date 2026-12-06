@@ -1,1 +1,259 @@
+---
+---
 
+// ♡ strwbrycodes · pink cute gothic ♡
+// Put this file at: assets/css/style.scss
+
+// ---------- palette ----------
+$plum-black:   #1a0f18;   // page background
+$plum:         #2a1626;   // cards / code
+$wine:         #4a1d3d;   // deep header shade
+$berry:        #8a2455;   // header glow
+$hot-pink:     #ff7eb6;   // links + accents
+$blush:        #f9d3e3;   // body text
+$ribbon:       #ffb3d1;   // headings
+$lace:         #fff0f6;   // brightest highlights
+
+// ---------- override Cayman variables (must come BEFORE the import) ----------
+$header-heading-color:       $lace;
+$header-bg-color:            $wine;
+$header-bg-color-secondary:  $berry;
+$section-headings-color:     $ribbon;
+$body-text-color:            $blush;
+$body-link-color:            $hot-pink;
+$blockquote-text-color:      $ribbon;
+$blockquote-border-color:    $hot-pink;
+$code-bg-color:              $plum;
+$code-text-color:            $lace;
+$border-color:               #5c2a4d;
+$table-border-color:         #5c2a4d;
+$hr-border-color:            #5c2a4d;
+
+@import "jekyll-theme-cayman";
+
+// ---------- fonts ----------
+@import url("https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@500;700&family=Quicksand:wght@400;500;700&display=swap");
+
+$font-display: "Grenze Gotisch", "Georgia", serif;
+$font-body:    "Quicksand", "Helvetica Neue", Arial, sans-serif;
+
+// ---------- base ----------
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: $font-body;
+  background-color: $plum-black;
+  // tiny pink polka dots, like sprinkles on a dark cake
+  background-image:
+    radial-gradient(rgba($hot-pink, .10) 1.5px, transparent 1.5px),
+    radial-gradient(rgba($hot-pink, .06) 1px, transparent 1px);
+  background-size: 28px 28px, 28px 28px;
+  background-position: 0 0, 14px 14px;
+  color: $blush;
+}
+
+::selection { background: $hot-pink; color: $plum-black; }
+
+// ---------- header with scalloped lace edge (the star of the show) ----------
+.page-header {
+  position: relative;
+  padding-bottom: 5.5rem;
+  background-color: $wine;
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba($hot-pink, .35), transparent 45%),
+    radial-gradient(circle at 85% 70%, rgba($ribbon, .20), transparent 40%),
+    linear-gradient(160deg, $plum-black 0%, $wine 55%, $berry 100%);
+
+  // scalloped lace trim along the bottom
+  &::after {
+    content: "";
+    position: absolute;
+    left: 0; right: 0; bottom: -1px;
+    height: 22px;
+    background:
+      radial-gradient(circle at 14px 0, transparent 13px, $plum-black 14px) repeat-x;
+    background-size: 28px 22px;
+    pointer-events: none;
+  }
+  // thin dotted stitching just above the trim
+  &::before {
+    content: "";
+    position: absolute;
+    left: 0; right: 0; bottom: 26px;
+    border-top: 2px dotted rgba($ribbon, .55);
+    pointer-events: none;
+  }
+}
+
+.project-name {
+  font-family: $font-display;
+  font-weight: 700;
+  font-size: 3.2rem;
+  letter-spacing: .02em;
+  color: $lace;
+  text-shadow:
+    0 0 6px rgba($hot-pink, .9),
+    0 0 22px rgba($hot-pink, .55),
+    2px 2px 0 $wine;
+}
+
+.project-tagline {
+  font-family: $font-body;
+  font-weight: 500;
+  color: $ribbon;
+  opacity: 1;
+  max-width: 34rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+// ---------- buttons ----------
+.btn {
+  font-family: $font-body;
+  font-weight: 700;
+  color: $lace;
+  background-color: rgba($plum-black, .35);
+  border: 2px solid $ribbon;
+  border-radius: 999px;
+  padding: .55rem 1.3rem;
+  transition: background-color .2s, color .2s, box-shadow .2s;
+
+  &:hover {
+    color: $plum-black;
+    background-color: $ribbon;
+    border-color: $ribbon;
+    box-shadow: 0 0 14px rgba($hot-pink, .8);
+  }
+}
+
+// ---------- content ----------
+.main-content {
+  font-family: $font-body;
+  line-height: 1.75;
+  color: $blush;
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: $font-display;
+    font-weight: 700;
+    color: $ribbon;
+    margin-top: 2rem;
+  }
+
+  h1 { font-size: 2.3rem; text-shadow: 0 0 12px rgba($hot-pink, .45); }
+  h2 {
+    font-size: 1.9rem;
+    border-bottom: 2px dotted rgba($ribbon, .45);
+    padding-bottom: .3rem;
+    // a little bow-ish heart before each section title
+    &::before { content: "♡ "; color: $hot-pink; }
+  }
+  h3 { font-size: 1.5rem; }
+
+  a {
+    color: $hot-pink;
+    text-decoration: none;
+    border-bottom: 1px dashed rgba($hot-pink, .6);
+    transition: color .15s, text-shadow .15s;
+
+    &:hover {
+      color: $lace;
+      text-shadow: 0 0 10px $hot-pink;
+    }
+  }
+
+  // list bullets become tiny hearts
+  ul { list-style: none; padding-left: 1.4rem; }
+  ul > li { position: relative; }
+  ul > li::before {
+    content: "♥";
+    position: absolute;
+    left: -1.3rem;
+    color: $hot-pink;
+    font-size: .8em;
+    top: .25em;
+  }
+
+  img {
+    max-width: 100%;
+    border: 2px solid $ribbon;
+    border-radius: 14px;
+    box-shadow: 0 0 18px rgba($hot-pink, .3);
+  }
+
+  blockquote {
+    margin: 1.5rem 0;
+    padding: .6rem 1.2rem;
+    background: rgba($plum, .8);
+    border-left: 4px solid $hot-pink;
+    border-radius: 0 12px 12px 0;
+    font-style: italic;
+  }
+
+  hr {
+    border: 0;
+    height: 14px;
+    background: none;
+    text-align: center;
+    overflow: visible;
+    &::after {
+      content: "✦ ♡ ✦";
+      color: $hot-pink;
+      letter-spacing: .6em;
+      font-size: .9rem;
+    }
+  }
+
+  table {
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 1px solid #5c2a4d;
+    border-radius: 12px;
+    overflow: hidden;
+    th { background: $wine; color: $lace; }
+    td { background: rgba($plum, .7); }
+    th, td { border-color: #5c2a4d; }
+  }
+
+  code {
+    font-family: "Fira Code", "Consolas", monospace;
+    background: $plum;
+    color: $ribbon;
+    border: 1px solid #5c2a4d;
+    border-radius: 6px;
+    padding: .1em .4em;
+  }
+
+  pre, .highlight pre {
+    background: $plum;
+    border: 1px solid $ribbon;
+    border-radius: 12px;
+    box-shadow: 0 0 0 3px $plum-black, 0 0 0 4px rgba($hot-pink, .5);
+    code { background: none; border: 0; padding: 0; color: $lace; }
+  }
+}
+
+// ---------- footer ----------
+.site-footer {
+  font-family: $font-body;
+  border-top: 2px dotted rgba($ribbon, .45);
+  color: rgba($blush, .7);
+  a { color: $hot-pink; }
+}
+
+// ---------- keyboard focus (accessibility) ----------
+a:focus-visible, .btn:focus-visible {
+  outline: 3px solid $lace;
+  outline-offset: 3px;
+}
+
+// ---------- mobile ----------
+@media screen and (max-width: 42em) {
+  .project-name { font-size: 2.2rem; }
+  .page-header { padding-bottom: 4.5rem; }
+}
+
+// ---------- respect reduced motion ----------
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
