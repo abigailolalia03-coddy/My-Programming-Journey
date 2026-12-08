@@ -34,8 +34,7 @@ I'm a BSIT student who is starting my journey in the world of programming and te
 ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔
 ## ⊹ ︶︶︶  ୨୧  ︶︶︶ ⊹ ︶︶︶  ୨୧  ︶︶︶ ⊹ ︶︶︶  ୨୧  ︶︶︶ ⊹
 ## My Codingsssss Yeszzzz :3 
-- [Midterm lab Task #1](![Uploading TwoDim.jpg…]()
-)
+- [Midterm lab Task #1](https://api9.ilovepdf.com/v1/download/ybqp2A89cx76h1c0vr3l4hfpvtcm9ywbx1m7dm01r2d54393m4pydzmk8bdf4gpq1d51Apm1jmAmmwfA27z02wnnAmpplAdhA27v3z22ygbm2m2w1q2Al3trql6ys0kp5f465xwpy6hmdjqwArttw4xfsj5thl89y1q07vd2p9jx6tbbh6yq)
 - [Midterm lab Task #2]()
 - [Midterm lab Task #3]()
 - [Midterm lab Task #4]()
