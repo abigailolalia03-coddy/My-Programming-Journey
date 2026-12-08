@@ -35,9 +35,9 @@ I'm a BSIT student who is starting my journey in the world of programming and te
 ## ⊹ ︶︶︶  ୨୧  ︶︶︶ ⊹ ︶︶︶  ୨୧  ︶︶︶ ⊹ ︶︶︶  ୨୧  ︶︶︶ ⊹
 ## My Codingsssss Yeszzzz :3 
 - [Midterm lab Task #1](https://api9.ilovepdf.com/v1/download/ybqp2A89cx76h1c0vr3l4hfpvtcm9ywbx1m7dm01r2d54393m4pydzmk8bdf4gpq1d51Apm1jmAmmwfA27z02wnnAmpplAdhA27v3z22ygbm2m2w1q2Al3trql6ys0kp5f465xwpy6hmdjqwArttw4xfsj5thl89y1q07vd2p9jx6tbbh6yq)
-- [Midterm lab Task #2]()
-- [Midterm lab Task #3]()
-- [Midterm lab Task #4]()
+- [Midterm lab Task #2](https://api95.ilovepdf.com/v1/download/5s0xhf9mrg3b58755k9t0rszsz55h0kcpt80m8lskss9418rcAxvlp5lydlms20s7Agjphx306rqxdqrq6hymwmtlt4bc7c754sw4lsrlsx0pz0trf84td17bk098h5jsn5fdbljrm8y1tphd73pzn23md8795thl7whzdrvm1pbthx8w451)
+- [Midterm lab Task #3](https://api19.ilovepdf.com/v1/download/qhr4qx67xpAs1x42r19jk678hsby63dsdl9qvq1srq9xy9crd8p8nr5skkz226msty78dfm4cmAfdb9jyxtd703m4mvb3rm1j3h7b9xf23Ay1x4jp21fkh5j6Ajj7vlxp3ywkzt6l78cAfsk4kn0tgbblp7kghyAd426c48kxwcyfcc8rAgq)
+- [Midterm lab Task #4](https://api111.ilovepdf.com/v1/download/hh8hjAhjng9b2fd9fmn77ktbhzzw0ll8w1xkwqc6054vs2lqf38qpz7759x69tqylAc6z4m198sbthjkt5c35dbqjgbgdh3d249kxcz7m51v1gjpz5qmfc60t1vsvwfmA02s7wpfmkvgfxxblAslfcrh2mn56kqfgAnhq8cz2g47hffp5m0q)
 
 ## My Journey ( ꩜ ᯅ ꩜;)⁭ ⁭
 
